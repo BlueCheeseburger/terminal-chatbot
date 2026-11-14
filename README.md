@@ -65,6 +65,8 @@ The prompt box grows with each new line up to 5 lines tall, then scrolls. Plain 
 
 ```text
 gemini-4-argon
+gemini-4-carbon
+gemini-4-hydrogen
 gemini-3.8-flash
 gemini-3.6-flash
 gemini-3-flash-preview

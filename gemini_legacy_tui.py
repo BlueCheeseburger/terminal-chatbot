@@ -189,6 +189,8 @@ DEFAULT_THEME_ID = "midnight"
 
 MODEL_CATALOG: Sequence[ModelSpec] = (
     ModelSpec("gemini-4-argon", "Gemini 4 Argon", "Gemini 4", "gemini", "Current stable"),
+    ModelSpec("gemini-4-carbon", "Gemini 4 Carbon", "Gemini 4", "gemini", "Current stable"),
+    ModelSpec("gemini-4-hydrogen", "Gemini 4 Hydrogen", "Gemini 4", "gemini", "Current stable"),
     ModelSpec("gemini-3.8-flash", "Gemini 3.8 Flash", "Gemini Flash", "gemini", "Current stable"),
     ModelSpec("gemini-3.6-flash", "Gemini 3.6 Flash", "Gemini Flash", "gemini", "Current stable"),
     ModelSpec("gemini-3-flash-preview", "Gemini 3 Flash", "Gemini Flash", "gemini", "Preview"),
