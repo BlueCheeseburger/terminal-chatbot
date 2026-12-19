@@ -68,6 +68,7 @@ gemini-4-argon          (deprecated; routes to gemini-4-carbon after Dec 15, 202
 gemini-4-carbon
 gemini-4-neon
 gemini-4-hydrogen
+gemini-helium
 gemini-3.8-flash
 gemini-3.6-flash
 gemini-3-flash-preview

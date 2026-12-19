@@ -192,6 +192,7 @@ MODEL_CATALOG: Sequence[ModelSpec] = (
     ModelSpec("gemini-4-carbon", "Gemini 4 Carbon", "Gemini 4", "gemini", "Current stable"),
     ModelSpec("gemini-4-neon", "Gemini 4 Neon", "Gemini 4", "gemini", "Current stable"),
     ModelSpec("gemini-4-hydrogen", "Gemini 4 Hydrogen", "Gemini 4", "gemini", "Current stable"),
+    ModelSpec("gemini-helium", "Gemini Helium", "Gemini Helium", "gemini", "Listed on Google's model page; status not confirmed"),
     ModelSpec("gemini-3.8-flash", "Gemini 3.8 Flash", "Gemini Flash", "gemini", "Current stable"),
     ModelSpec("gemini-3.6-flash", "Gemini 3.6 Flash", "Gemini Flash", "gemini", "Current stable"),
     ModelSpec("gemini-3-flash-preview", "Gemini 3 Flash", "Gemini Flash", "gemini", "Preview"),
