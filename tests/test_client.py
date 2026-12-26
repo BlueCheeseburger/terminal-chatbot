@@ -108,10 +108,10 @@ class FakeScreen:
 class ClientTests(unittest.TestCase):
     def test_catalog_has_requested_models_and_greys_out_retired_ones(self):
         identifiers = [model.identifier for model in MODEL_CATALOG]
-        self.assertEqual(identifiers[0], "gemini-4-argon")
+        self.assertEqual(identifiers[0], "gemini-4-carbon")
         for wanted in ("gemini-3.8-flash", "gemini-flash-latest"):
             self.assertFalse(MODEL_BY_ID[wanted].retired)
-        for old in ("gemini-3.5-flash", "gemini-1.5-flash", "gemini-1.5-flash-001", "gemini-1.5-flash-002",
+        for old in ("gemini-4-argon", "gemini-3.5-flash","gemini-1.5-flash", "gemini-1.5-flash-001", "gemini-1.5-flash-002",
                     "gemini-2.0-flash", "gemini-2.0-flash-001", "gemini-2.0-flash-exp", "chat-bison-001"):
             self.assertTrue(MODEL_BY_ID[old].retired)
         palm = [model.identifier for model in MODEL_CATALOG if model.protocol == "palm"]

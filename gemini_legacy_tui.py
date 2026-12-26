@@ -188,7 +188,6 @@ DEFAULT_THEME_ID = "midnight"
 
 
 MODEL_CATALOG: Sequence[ModelSpec] = (
-    ModelSpec("gemini-4-argon", "Gemini 4 Argon", "Gemini 4", "gemini", "Deprecated; routes to gemini-4-carbon after Dec 15, 2026"),
     ModelSpec("gemini-4-carbon", "Gemini 4 Carbon", "Gemini 4", "gemini", "Current stable"),
     ModelSpec("gemini-4-neon", "Gemini 4 Neon", "Gemini 4", "gemini", "Current stable"),
     ModelSpec("gemini-4-hydrogen", "Gemini 4 Hydrogen", "Gemini 4", "gemini", "Current stable"),
@@ -198,6 +197,7 @@ MODEL_CATALOG: Sequence[ModelSpec] = (
     ModelSpec("gemini-3-flash-preview", "Gemini 3 Flash", "Gemini Flash", "gemini", "Preview"),
     ModelSpec("gemini-flash-latest", "Gemini Flash (latest alias)", "Gemini Flash", "gemini", "Moving alias"),
     ModelSpec("gemini-mock-model", "Mock model (local test server)", "Testing", "gemini", "Fake replies from tools/mock_gemini_server.py on this machine; no API key or credits", False, True),
+    ModelSpec("gemini-4-argon", "Gemini 4 Argon", "Unavailable", "gemini", "Retired; no longer on Google's model list; API routes to gemini-4-carbon since Dec 15, 2026", True),
     ModelSpec("gemini-3.7-flash", "Gemini 3.7 Flash", "Unavailable", "gemini", "Not on Google's current model list", True),
     ModelSpec("gemini-3.5-flash", "Gemini 3.5 Flash", "Unavailable", "gemini", "Not on Google's current model list; likely 404", True),
     ModelSpec("gemini-2.5-flash", "Gemini 2.5 Flash", "Unavailable", "gemini", "Deprecated; no longer selectable in AI Studio; API routes to gemini-3.5-flash-lite", True),
